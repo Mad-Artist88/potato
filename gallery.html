@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Галерея блюд — PotatoMaster</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="highslide-with-gallery.js"></script>
+    <script type="text/javascript">
+        hs.graphicsDir = 'highslide/graphics/';
+        hs.align = 'center';
+        hs.transitions = ['expand', 'crossfade'];
+        hs.fadeInOut = true;
+        hs.dimmingOpacity = 0.8;
+        hs.outlineType = 'rounded-white';
+        hs.captionEval = 'this.thumb.alt';
+    </script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="header__logo">Potato<span class="header__logo-highlight">Master</span></a>
+            <nav class="menu">
+                <ul class="menu__list">
+                    <li><a href="index.html" class="menu__link">Главная</a></li>
+                    <li><a href="types.html" class="menu__link">Сорта и Типы</a></li>
+                    <li><a href="recipes.html" class="menu__link">Рецепты</a></li>
+                    <li><a href="gallery.html" class="menu__link menu__link_active">Галерея</a></li>
+                    <li><a href="secrets.html" class="menu__link">Секреты Шефа</a></li>
+                    <li><a href="contact.html" class="menu__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h1 class="section__title">Визуальный гид по готовым блюдам</h1>
+        <p class="section__text">Нажмите на любое изображение, чтобы открыть интерактивный полноэкранный слайдер и детально рассмотреть текстуру правильно приготовленного картофеля.</p>
+
+        <div class="card-grid">
+            <article class="dish-card">
+                <a href="images/potato1.jpg" class="highslide" onclick="return hs.expand(this)">
+                    <img src="images/potato1_small.png" class="dish-card__image" alt="Пюре воздушное Адретта">
+                </a>
+                <h3 class="dish-card__title">Пюре воздушное Адретта</h3>
+                <p class="dish-card__desc">Лёгкое и бархатистое пюре из сортов с высоким содержанием крахмала.</p>
+            </article>
+            <article class="dish-card">
+                <a href="images/potato2.jpg" class="highslide" onclick="return hs.expand(this)">
+                    <img src="images/potato2_small.png" class="dish-card__image" alt="Драники хрустящие из Синеглазки">
+                </a>
+                <h3 class="dish-card__title">Драники хрустящие из Синеглазки</h3>
+                <p class="dish-card__desc">Тонкие кружочки, жареные до золотистой корочки, оставляют салатный вкус внутри.</p>
+            </article>
+            <article class="dish-card">
+                <a href="images/potato3.jpg" class="highslide" onclick="return hs.expand(this)">
+                    <img src="images/potato3_small.jpg" class="dish-card__image" alt="Запеченные дольки Гала">
+                </a>
+                <h3 class="dish-card__title">Запеченные дольки Гала</h3>
+                <p class="dish-card__desc">Хрустящие дольки с медовым оттенком и ровной запечённой корочкой.</p>
+            </article>
+            <article class="dish-card">
+                <a href="images/potato4.jpg" class="highslide" onclick="return hs.expand(this)">
+                    <img src="images/potato4_small.jpg" class="dish-card__image" alt="Немецкий салат Ред Скарлетт">
+                </a>
+                <h3 class="dish-card__title">Немецкий салат Ред Скарлетт</h3>
+                <p class="dish-card__desc">Свежий салат из полузапечённого картофеля, идеальный для летних столов.</p>
+            </article>
+            <article class="dish-card">
+                <a href="images/potato5.jpg" class="highslide" onclick="return hs.expand(this)">
+                    <img src="images/potato5_small.jpg" class="dish-card__image" alt="Картофельная запеканка с сыром">
+                </a>
+                <h3 class="dish-card__title">Картофельная запеканка с сыром</h3>
+                <p class="dish-card__desc">Слойный гратен с тягучим сыром и тонкими ломтиками картофеля.</p>
+            </article>
+            <article class="dish-card">
+                <a href="images/potato6.jpg" class="highslide" onclick="return hs.expand(this)">
+                    <img src="images/potato6_small.jpg" class="dish-card__image" alt="Гратен Дофинуа слайсы">
+                </a>
+                <h3 class="dish-card__title">Гратен Дофинуа слайсы</h3>
+                <p class="dish-card__desc">Тонко нарезанные кусочки, запечённые до румяной хрустящей корочки.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__left">
+                <a href="index.html" class="footer__logo">PotatoMaster</a>
+            </div>
+            <div class="footer__center">
+                <div class="footer__apps">
+                    <div class="app-box"><img src="images/google.png" alt="Google Play"></div>
+                    <div class="app-box"><img src="images/apps.png" alt="App Store"></div>
+                </div>
+            </div>
+            <div class="footer__right">
+                <div class="footer__conclusion">
+                    <strong class="footer__conclusion-title">Главный вывод</strong>
+                    <blockquote class="footer__conclusion-text">
+                        Картофель не бывает «плохим» или «хорошим». Он бывает просто неправильно выбранным под задачу. Научитесь определять тип клубня — и 90% кулинарных неудач исчезнут сами собой.
+                    </blockquote>
+                </div>
+                <div class="footer__bottom">
+                    <span>© 2026 PotatoMaster Энциклопедия.</span>
+                    <nav class="footer__links"><a href="#">Пользовательское соглашение</a><a href="#">Приватность</a></nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

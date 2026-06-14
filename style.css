@@ -1,0 +1,682 @@
+/* ==========================================================================
+   Базовые стили и обнуление
+   ========================================================================== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', 'Segoe UI', sans-serif;
+    color: #2c2c2c;
+    background-color: #fdfbfa;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1140px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ==========================================================================
+   Блок: Шапка сайта (.header) - Flexbox
+   ========================================================================== */
+.header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 85px;
+}
+
+.header__logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #5c4033;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.header__logo-highlight {
+    color: #d2a15e;
+}
+
+/* Блок: Меню (.menu) */
+.menu__list {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+.menu__link {
+    text-decoration: none;
+    color: #555555;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.menu__link:hover,
+.menu__link_active {
+    color: #d2a15e;
+}
+
+/* ==========================================================================
+   Блок: Промо-баннер (.hero)
+   ========================================================================== */
+.hero {
+    background: linear-gradient(rgba(40, 30, 25, 0.75), rgba(40, 30, 25, 0.75)), url('potates.png') center/cover no-repeat;
+    color: #ffffff;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero__title {
+    font-size: 44px;
+    margin: 0 0 20px 0;
+    font-weight: 700;
+}
+
+.hero__subtitle {
+    font-size: 18px;
+    margin-bottom: 35px;
+    opacity: 0.9;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero__button {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: #d2a15e;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+.hero__button:hover {
+    background-color: #b88646;
+}
+
+/* ==========================================================================
+   Блок: Якорные метки (.shortcuts)
+   ========================================================================== */
+.shortcuts {
+    background-color: #f7f5f2;
+    padding: 15px 0;
+    border-bottom: 1px solid #e8e3dc;
+}
+
+.shortcuts__container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.shortcuts__title {
+    font-weight: 700;
+    font-size: 13px;
+    color: #5c4033;
+    text-transform: uppercase;
+}
+
+.shortcuts__link {
+    color: #b88646;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    border-bottom: 1px dashed #b88646;
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.shortcuts__link:hover {
+    color: #5c4033;
+    border-color: #5c4033;
+}
+
+/* ==========================================================================
+   Блок: Секция контента (.section)
+   ========================================================================== */
+.section {
+    padding: 70px 0;
+}
+
+.section_bg_light {
+    background-color: #fbf9f6;
+}
+
+.section__title {
+    font-size: 30px;
+    color: #5c4033;
+    margin-top: 0;
+    margin-bottom: 25px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section__title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background-color: #d2a15e;
+}
+
+.section__text {
+    font-size: 16px;
+    color: #4a4a4a;
+    margin-bottom: 20px;
+    max-width: 850px;
+    text-align: justify;
+}
+
+.section__row {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.section__content {
+    flex: 1 1 620px;
+    min-width: 300px;
+}
+
+.types-gif {
+    flex: 0 0 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-self: flex-start;
+    position: sticky;
+    top: 120px;
+    background-color: #ffffff;
+    border: 1px solid #e8e3dc;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 16px 30px rgba(0,0,0,0.06);
+}
+
+.types-gif__header {
+    border-bottom: 1px solid #e8e3dc;
+    padding-bottom: 12px;
+}
+
+.types-gif__header-title {
+    margin: 0;
+    font-size: 18px;
+    color: #5c4033;
+    font-weight: 700;
+}
+
+.types-gif__list {
+    display: grid;
+    gap: 18px;
+}
+
+.types-gif__item {
+    display: grid;
+    gap: 12px;
+    text-align: center;
+}
+
+.types-gif__image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.types-gif__label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background-color: #d2a15e;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* ==========================================================================
+   Блок: Сетка рецептов и сортов (.card-grid) - CSS Grid
+   ========================================================================== */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.gallery-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+.gallery-table__cell {
+    padding: 10px;
+    vertical-align: top;
+}
+
+.gallery__image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.gallery-table__cell p {
+    margin: 10px 0 0;
+    color: #5c4033;
+    font-weight: 600;
+    text-align: center;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.summary-table th,
+.summary-table td {
+    padding: 14px 18px;
+    border: 1px solid #e8e3dc;
+    text-align: left;
+    vertical-align: top;
+}
+
+.summary-table th {
+    background-color: #f7f5f2;
+    color: #5c4033;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+}
+
+.summary-table tbody tr:nth-child(odd) {
+    background-color: #fbf9f6;
+}
+
+.summary-table tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+.dish-card {
+    background-color: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+    padding: 25px;
+    border: 1px solid #eae5df;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dish-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.dish-card__image-placeholder {
+    height: 180px;
+    background-color: #f3eee7;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.dish-card__image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px 6px 0 0;
+    margin-bottom: 20px;
+}
+
+.dish-card__title {
+    font-size: 20px;
+    color: #5c4033;
+    margin: 0 0 10px 0;
+}
+
+.dish-card__desc {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+.dish-card__tag {
+    display: inline-block;
+    padding: 4px 10px;
+    background-color: #f3eee7;
+    color: #5c4033;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 3px;
+}
+
+.gallery-caption {
+    text-align: center;
+    margin: 8px 0 6px;
+    font-weight: 700;
+    color: #5c4033;
+    font-size: 16px;
+}
+
+/* ==========================================================================
+   Двухколоночный макет (.layout-split) - Flexbox
+   ========================================================================== */
+.layout-split {
+    display: flex;
+    gap: 50px;
+    padding: 50px 0;
+}
+
+.layout-split__main {
+    flex: 2;
+}
+
+.layout-split__sidebar {
+    flex: 1;
+}
+
+/* ==========================================================================
+   Блок: Форма связи (.form-feedback)
+   ========================================================================== */
+.form-feedback {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 6px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.03);
+    border: 1px solid #eae5df;
+}
+
+.form-feedback__group {
+    margin-bottom: 20px;
+}
+
+.form-feedback__label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #5c4033;
+}
+
+.form-feedback__input,
+.form-feedback__textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.form-feedback__input:focus,
+.form-feedback__textarea:focus {
+    border-color: #d2a15e;
+    outline: none;
+}
+
+.form-feedback__button {
+    background-color: #5c4033;
+    color: #ffffff;
+    border: none;
+    padding: 14px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.form-feedback__button:hover {
+    background-color: #422e25;
+}
+
+/* ==========================================================================
+   Блок: Карта (.map-container)
+   ========================================================================== */
+.map-container {
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    margin-top: 25px;
+}
+
+.map-container__iframe {
+    width: 100%;
+    height: 380px;
+    border: 0;
+    display: block;
+}
+
+/* ==========================================================================
+   Блок: Подвал (.footer) - Стиль чёрной полосы
+   ========================================================================== */
+.footer {
+    background-color: #0b0b0b;
+    color: #ffffff;
+    padding: 22px 0;
+    margin-top: 60px;
+}
+
+.footer__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer__left,
+.footer__center,
+.footer__right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer__logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+}
+
+.footer__apps {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.app-box {
+    width: 110px;
+    height: 40px;
+    background-color: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.04);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+}
+
+.app-box img {
+    max-height: 28px;
+    display: block;
+}
+
+.footer__bottom {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    color: rgba(255,255,255,0.85);
+    font-size: 14px;
+}
+
+.footer__links a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    margin-left: 12px;
+    font-size: 13px;
+}
+
+.footer__links a:hover {
+    color: #ffffff;
+}
+
+.footer__copy {
+    margin: 0;
+    font-size: 14px;
+}
+
+.footer__conclusion {
+    width: 100%;
+    padding: 20px 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin-top: 16px;
+}
+
+.footer__conclusion-title {
+    display: block;
+    font-weight: 700;
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.footer__conclusion-text {
+    margin: 0;
+    padding-left: 20px;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.9);
+    border-left: 3px solid rgba(255,165,0,0.6);
+    line-height: 1.6;
+    font-style: italic;
+    background: linear-gradient(135deg, rgba(255,140,0,0.15) 0%, rgba(255,165,0,0.08) 100%);
+    border-radius: 4px;
+}
+
+.recipes-conclusion {
+    margin: 40px 0;
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(255,140,0,0.12) 0%, rgba(255,165,0,0.06) 100%);
+    border-left: 4px solid rgba(255,140,0,0.7);
+    border-radius: 4px;
+}
+
+.recipes-conclusion__title {
+    display: block;
+    font-weight: 700;
+    font-size: 16px;
+    color: #5c4033;
+    margin-bottom: 16px;
+}
+
+.recipes-conclusion__content {
+    margin: 0;
+}
+
+.recipes-conclusion__list {
+    margin: 0 0 16px 0;
+    padding-left: 24px;
+    list-style: none;
+}
+
+.recipes-conclusion__list li {
+    margin-bottom: 10px;
+    color: #2c2c2c;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.recipes-conclusion__hint {
+    margin: 0;
+    padding: 12px 16px;
+    background: rgba(255,165,0,0.08);
+    border-left: 3px solid rgba(255,140,0,0.6);
+    color: #2c2c2c;
+    font-size: 13px;
+    line-height: 1.6;
+    border-radius: 3px;
+}
+
+@media (max-width: 768px) {
+    .footer__container {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+    .footer__apps { justify-content:center; }
+    .footer__bottom { justify-content:center; }
+}
+
+/* ==========================================================================
+   Адаптивные медиа-запросы
+   ========================================================================== */
+@media (max-width: 992px) {
+    .layout-split {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .header__container {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+        gap: 15px;
+    }
+    .menu__list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero__title {
+        font-size: 30px;
+    }
+    .footer__container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
